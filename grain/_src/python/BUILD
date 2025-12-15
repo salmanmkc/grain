@@ -12,6 +12,7 @@ py_library(
         "//grain/_src/core:monitoring",
         "@pypi//etils:pkg",
         "@abseil-py//absl/logging",
+        "//grain/_src/python/dataset:base",
         "//grain/_src/python/dataset:stats",
     ] + select({
         "@platforms//os:windows": [],
